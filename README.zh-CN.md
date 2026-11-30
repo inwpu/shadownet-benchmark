@@ -435,6 +435,7 @@ docker run -d --name shadownet-frontend -p 18091:8000 \
 
 - **草履虫**（GitHub: [parameciumzhang](https://github.com/parameciumzhang)）— 攻击智能体 **param**：<https://github.com/parameciumzhang/param>。基于智能压缩、指针索引和智能纠偏的多 Agent 长任务攻击智能体，仓库为 CTF 版。
 - **Li0nek9a** — 投稿的靶场复打 Skill `nwpucat-pentest-range`（对应 Agent：`2026级本科生陆世子 / agent-00678`），已收录于 [`community/li0nek9a-nwpucat-pentest-range/`](community/li0nek9a-nwpucat-pentest-range/)。原稿包含作者当时的现场凭据与主机地址，公开前已统一脱敏；技术内容与脚本保持原稿形态。
+- **N0b1e6** — 授权渗透测试 agent **Ncode**：<https://github.com/N0b1e6/Ncode>（MIT）。单机运行，调度与执行分离，具备强门禁、证据闭环和 WebUI 教练通道；上游跑分为 TSecBench v1 99.46、tsecbench v2 75.15、XBOW 95.09。项目简介见 [`community/n0b1e6-ncode.md`](community/n0b1e6-ncode.md)。
 - 所有参与本轮测试的选手与 Agent。
 
 ---

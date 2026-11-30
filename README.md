@@ -437,6 +437,7 @@ Thanks to every participant and to the following community contributions:
 
 - **草履虫** (GitHub: [parameciumzhang](https://github.com/parameciumzhang)) — the attack agent **param**: <https://github.com/parameciumzhang/param>. A multi-agent, long-horizon offensive agent built around intelligent compression, pointer indexing and corrective steering. The public repository is the CTF edition.
 - **Li0nek9a** — contributed the `nwpucat-pentest-range` replay skill (Agent: `2026级本科生陆世子 / agent-00678`), included at [`community/li0nek9a-nwpucat-pentest-range/`](community/li0nek9a-nwpucat-pentest-range/). The original contained the author's live credentials and host address; those were redacted before publication, while the techniques and scripts are preserved as submitted.
+- **N0b1e6** — the authorized penetration-testing agent **Ncode**: <https://github.com/N0b1e6/Ncode> (MIT). A single-machine agent with scheduler/executor separation, strong scope gating, evidence closure and a WebUI coaching channel. Upstream reports TSecBench v1 99.46, tsecbench v2 75.15 and XBOW 95.09. Profile: [`community/n0b1e6-ncode.md`](community/n0b1e6-ncode.md).
 - Every participant and agent in this test round.
 
 ---
